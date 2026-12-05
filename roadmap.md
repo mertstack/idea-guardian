@@ -6,5 +6,6 @@
 - [x] Gönderilen analiz gereksinimlerini Pro, Expert ve Intelligence derinliklerine dağıt.
 - [x] Paketlere göre gerçek rapor alanlarını, kaynak güvenliğini ve analiz akışını test et.
 - [x] Ana sayfadaki 3D küreyi ilk haline geri getir
-- [ ] Süresiz ücretsiz paket yerine gerçek 7 günlük denemeyi uygula; ödeme bağlantısı onayı ve kurulumu bekleniyor.
-- [ ] Intelligence için aylık 45 dolar yükseltme teklifini uygula; teklifin kime ve ne kadar süreyle sunulacağı ile ödeme bağlantısı bekleniyor.
+- [ ] Polar.sh ödeme bağlantısını kur; Paddle kullanılmayacak, Polar bağlantısı bekleniyor.
+- [ ] Süresiz ücretsiz paket yerine gerçek 7 günlük denemeyi uygula; Polar kurulumu bekleniyor.
+- [ ] Denemesi biten herkese ve Pro'yu seçene ödeme öncesinde Intelligence teklifi göster: ilk ay 45 USD, sonraki aylarda 59 USD; Polar kurulumu bekleniyor.
