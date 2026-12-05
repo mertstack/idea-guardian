@@ -6,3 +6,5 @@
 - [x] Gönderilen analiz gereksinimlerini Pro, Expert ve Intelligence derinliklerine dağıt.
 - [x] Paketlere göre gerçek rapor alanlarını, kaynak güvenliğini ve analiz akışını test et.
 - [x] Ana sayfadaki 3D küreyi ilk haline geri getir
+- [ ] Süresiz ücretsiz paket yerine gerçek 7 günlük denemeyi uygula; ödeme bağlantısı onayı ve kurulumu bekleniyor.
+- [ ] Intelligence için aylık 45 dolar yükseltme teklifini uygula; teklifin kime ve ne kadar süreyle sunulacağı ile ödeme bağlantısı bekleniyor.
